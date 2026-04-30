@@ -1,0 +1,128 @@
+<html>
+    <head>
+        <title>Registration Form</title>
+        <style>
+            body{
+                background-color:rgb(242, 255, 255);
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                margin: 0;
+            }
+            .container{
+                background-color: white;
+                width: 60%;
+                padding: 20px;
+                border-radius: 20px;
+                border-color: aliceblue;     
+                box-shadow:0 5px 15px rgb(0,0,0,0.2);
+                margin: 50px auto;            
+            }
+            h1{
+                color: #0a758d;
+                font-style: italic;
+                text-align: center;
+            }
+            fieldset{
+                border: 1px solid #249eb9;
+                padding: 20px;
+                margin-bottom: 10px;
+                border-radius: 10px;
+            }
+            legend{
+                padding: 10px;
+                font-size:15px;
+                font-weight: bold;
+                color: #249eb9;
+            }
+            label{
+                display: block;
+                margin-bottom: 10px;
+                font-weight: bold;
+            }
+            input, select, textarea{
+                width:100%;
+                padding: 10px;
+                margin-bottom: 10px;
+                border-radius: 10px;
+                border: 1px solid #ccc;
+            }
+            .inline{
+                width: auto;
+                display: inline-block;
+                margin-left: 30px;
+            }
+            .buttons {
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                gap: 20px;
+                margin: 10px 230px;
+            }
+            .btn{
+                background-color: #249eb9;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 10px;
+                cursor: pointer;
+            }
+            .btn:hover{
+                background-color: #0b5869;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Registration Form </h1>
+
+            <form action="#">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <label for="password">Password:</label>
+                    <input type="text" id="password" name="password" placeholder="Enter your password">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Gender</legend>
+                    <input type="radio" id="gender" name="gender" value="male" class="inline">Male
+                    <input type="radio" id="gender" name="gender" value="female" class="inline">Female
+                    <input type="radio" id="gender" name="gender" value="other" class="inline">Other
+                </fieldset>
+
+                <fieldset>
+                    <legend>Hobbies</legend>
+                    <input type="checkbox" id="hobby" name="hobby" value="Reading" class="inline">Reading
+                    <input type="checkbox" id="hobby" name="hobby" value="Singing" class="inline">Singing
+                    <input type="checkbox" id="hobby" name="hobby" value="Playing" class="inline">Playing
+                    <input type="checkbox" id="hobby" name="hobby" value="Traveling" class="inline">Traveling  
+                    <input type="checkbox" id="hobby" name="hobby" value="Cooking" class="inline">Cooking
+                    <input type="checkbox" id="hobby" name="hobby" value="Dancing" class="inline">Dancing                  
+                </fieldset>
+
+                 <fieldset>
+                    <legend>Current Education</legend>
+                    <label for="course">
+                        <select name="course" id="course">
+                        <option value="select">--Select Course--</option>
+                        <option value="B.Tech">B.Tech</option>
+                        <option value="M.Tech">M.Tech</option>
+                        <option value="B.Sc">B.Sc</option>
+                        </select>
+                    </label>                  
+                </fieldset>
+                <fieldset>
+                    <legend>Feedback</legend>
+                    <label for="feedback">Your Feedback:</label>
+                    <textarea name="feedback" id="feedback" rows="5" placeholder="Enter your Feedback"></textarea>
+                </fieldset>
+                <div class="buttons">
+                    <input class="btn" type="submit" value="Submit">
+                    <input class="btn" type="reset" value="Reset">
+                </div>
+            </form>
+        </div>
+    </body>
+</html>

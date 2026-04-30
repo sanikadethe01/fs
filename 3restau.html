@@ -1,0 +1,135 @@
+<!-- Create a static web page for a restaurant menu. The page should include:
+
+ Restaurant name and description
+ Categories like Starters, Main Course, Desserts
+ Menu items displayed using lists or tables with prices
+ Highlight special Dishes using formatting tags
+Ensure proper alignment and readability using basic HTML structure. -->
+
+<html>
+
+<head>
+    <title>Restraurant menu page</title>
+</head>
+
+<body>
+    <style>
+        body {
+            background-color: beige;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 30px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            max-width: 90%;
+            margin: auto;
+        }
+        .hero{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            color: #761811;
+            font-style: italic;
+        }
+        h2{
+            background-color: #761811;
+            padding: 10px;
+            font-style: italic;
+            color: #ffffff;
+            border-radius: 10px;
+        }
+        table{
+            width: 80%;
+            border-collapse: separate;
+            margin: 20px auto;
+            align-items: center;         
+        }
+        th{
+            background-color: #d8e3e2;
+            padding: 10px;
+            text-align: left;
+        }
+        td{
+            padding: 10px;
+            text-align: left;
+        }
+        tr:hover{
+            background-color: #f2f2f2;
+        }
+        td:last-child,th:last-child{
+            text-align: right;
+        }
+    </style>
+    <div class="container">
+        <div class="hero">
+            <h1>Delicious Bites</h1>
+            <p>Welcome to Delicious Bites, where every dish is a celebration of flavor and quality!</p>
+        </div>
+        <hr>
+        <h2>🍽️ Starters</h2>
+        <table>
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Pizza</td>
+                <td>250/-</td>
+            </tr>
+            <tr>
+                <td>Pasta</td>
+                <td>200/-</td>
+            </tr>
+            <tr>
+                <td>Garlic Bread</td>
+                <td>150/-</td>
+            </tr>
+        </table>
+        <h2>🍝 Main Course</h2>
+        <table>
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Misal</td>
+                <td>180/-</td>
+            </tr>
+            <tr>
+                <td>Pav Bhaji</td>
+                <td>300/-</td>
+            </tr>
+            <tr>
+                <td>Panir Tikka</td>
+                <td>450/-</td>
+            </tr>
+        </table>
+        <h2>🍰 Desserts</h2>
+        <table>
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Ice Cream</td>
+                <td>90/-</td>
+            </tr>
+            <tr>
+                <td>Chocolate Cake</td>
+                <td>500/-</td>
+            </tr>
+            <tr>
+                <td>Tiramisu</td>
+                <td>350/-</td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>

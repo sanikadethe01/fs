@@ -1,0 +1,178 @@
+<!-- Design a Personal Portfolio Page using HTML and CSS. Use bootstrap CDN if required. -->
+
+<html>
+
+<head>
+    <title>My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: rgb(127, 218, 221);
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            align-items: center;
+        }
+
+        nav {
+            background-color: #333;
+            position: sticky;
+            color: white;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: auto;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            padding: auto;
+            margin: 10px;
+        }
+
+        header {
+            height: 80vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 90px;
+            gap: 50px;
+        }
+
+        img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border-color: black;
+            object-fit: cover;
+        }
+
+        section {
+            height: 40vh;
+            padding: 50px;
+            text-align: center;
+        }
+        .card {
+            display: inline-block;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin: 10px 20px ;
+            max-width: 500px;
+        }
+        h1 {
+            color: #023d35;
+            font-style: italic;
+        }
+        h2 {
+            color: #023d35;
+            text-decoration: underline;
+        }
+        .skills {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            padding: 20px;
+        }
+        .skills span {
+            background-color: #045348;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="logo ">Sanika's Portfolio</div>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto me-5 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <div>
+                <h1><Strong>Sanika Dethe</Strong></h1>
+                <p>Discover my projects, skills, and experience. Lorem ipsum dolor sit, amet consectetur adipisicing
+                    elit. Qui, necessitatibus rem reiciendis quas labore est at. Vel consequatur dolorem sapiente.</p>
+            </div>
+            <div>
+                <img src="ProfilePic.png" alt="Profile Picture">
+            </div>
+        </header>
+        <section>
+            <hr>
+            <div>
+                <h2>About Me</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate! Lorem ipsum dolor sit
+                    amet consectetur adipisicing elit. Voluptas, voluptate!</p>
+            </div>
+        </section>
+        <section>
+            <hr>
+            <div>
+                <h2>Projects</h2>
+                <div class="card">
+                    <h3>HMS</h3>
+                    <p>A healthcare management system for efficient patient and appointment management.</p>
+                </div>
+                <div class="card">
+                    <h3>Restaurant Management System</h3>
+                    <p>A restaurant management system for efficient order and inventory management.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <section>
+            <hr>
+            <div>
+                <h2>Skills</h2>
+                <div class="skills">
+                    <span >HTML</span>
+                    <span >CSS</span>
+                    <span >JavaScript</span>
+                    <span >Python</span>
+                    <span >Java</span>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2023 My Portfolio. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

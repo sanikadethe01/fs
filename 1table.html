@@ -1,0 +1,79 @@
+<!-- Create a static web page which defines all text formatting tags of HTML in tabular format. -->
+
+
+<html>
+    <head>
+        <title>Assignment No. 1</title>
+    </head>
+    <body>
+        <style>
+            body{
+                background-color: #f4f4f4;
+                font-family: Arial, sans-serif;
+                margin: 30px;
+            }
+            h1{
+                color: black;
+                font-style: italic;
+            }
+            table{
+                width: 80%;
+                border-collapse: collapse;
+                background-color: white;
+                margin:10px;
+            }
+            th,td,tr{
+                border: 1px solid black;
+                padding: 10px;
+                text-align: center;
+            }
+            th{
+                background-color: #045349;
+                color: white;
+            }
+            tr:nth-child(even){
+                background-color: #f2f2f2;
+            }
+        </style>
+    </body>
+    <center>
+    <h1> HTML TAGS </h1>
+    <table>
+        <tr>
+            <th>Tag</th>
+            <th>Syntax</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>&lt;html&gt;</td>
+            <td>&lt;html&gt;... &lt;/html&gt;</td>
+            <td>Root element of HTML</td>
+        </tr>
+         <tr>
+            <td>&lt;p&gt;</td>
+            <td>&lt;p&gt;... &lt;/p&gt;</td>
+            <td>Creates a paragraph</td>
+        </tr>
+         <tr>
+            <td>&lt;h1&gt; - &lt;h6&gt;</td>
+            <td>&lt;h1&gt;... &lt;/h1&gt;</td>
+            <td>Creates Headings</td>
+        </tr>
+         <tr>
+            <td>&lt;table&gt;</td>
+            <td>&lt;table&gt;... &lt;/table&gt;</td>
+            <td>Creates table</td>
+        </tr>
+        <tr>
+            <td>&lt;img&gt;</td>
+            <td>&lt;img src="img.png"&gt;</td>
+            <td>Creates image</td>
+        </tr>
+        <tr>
+            <td>&lt;a&gt;</td>
+            <td>&lt;a href="url"&gt;... &lt;/a&gt;</td>
+            <td>Creates a hyperlink</td>
+        </tr>
+    </table>
+    </center>
+</html>

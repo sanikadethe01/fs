@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Performance Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            background: #f4f6f9;
+        }
+
+        .card {
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>📊 Student Performance Dashboard</h1>
+
+        <div class="row mb-4">
+            <div class="col-md-6 mx-auto">
+                <label>Select Student:</label>
+                <select id="studentSelect" class="form-control">
+                    <option value="0">Sanika</option>
+                    <option value="1">Tapasvi</option>
+                    <option value="2">Pooja</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card p-3">
+                    <h5>Marks in Subjects</h5>
+                    <div style="height: 300px;">
+                        <canvas id="barChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card p-3">
+                    <h5>Grade Distribution</h5>
+                    <div style="height: 300px;">
+                        <canvas id="pieChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-12 mt-4">
+                <div class="card p-3">
+                    <h5>Progress Over Time</h5>
+                    <div style="height: 350px;">
+                        <canvas id="lineChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        const students = [
+            {
+                name: "Sanika",
+                marks: [80, 75, 90, 85, 70],
+                grades: [2, 2, 1], // A, B, C
+                progress: [60, 70, 75, 80, 85]
+            },
+            {
+                name: "Tapasvi",
+                marks: [60, 65, 70, 75, 80],
+                grades: [1, 3, 1],
+                progress: [50, 55, 60, 70, 75]
+            },
+            {
+                name: "Pooja",
+                marks: [90, 85, 88, 92, 95],
+                grades: [4, 1, 0],
+                progress: [80, 85, 88, 90, 95]
+            }
+        ];
+
+        const subjects = ["Math", "Science", "English", "Computer", "History"];
+        const gradeLabels = ["A", "B", "C"];
+        const months = ["Jan", "Feb", "Mar", "Apr", "May"];
+
+        let barChart, pieChart, lineChart;
+
+        function renderCharts(index) {
+            const student = students[index];
+
+            if (barChart) barChart.destroy();
+            if (pieChart) pieChart.destroy();
+            if (lineChart) lineChart.destroy();
+
+            barChart = new Chart(document.getElementById("barChart"), {
+                type: "bar",
+                data: {
+                    labels: subjects,
+                    datasets: [{
+                        label: "Marks",
+                        data: student.marks
+                    }]
+                }
+            });
+
+            pieChart = new Chart(document.getElementById("pieChart"), {
+                type: "pie",
+                data: {
+                    labels: gradeLabels,
+                    datasets: [{
+                        data: student.grades
+                    }]
+                }
+            });
+
+            lineChart = new Chart(document.getElementById("lineChart"), {
+                type: "line",
+                data: {
+                    labels: months,
+                    datasets: [{
+                        label: "Progress",
+                        data: student.progress,
+                        fill: false,
+                        tension: 0.3
+                    }]
+                }
+            });
+        }
+
+        document.getElementById("studentSelect").addEventListener("change", function () {
+            renderCharts(this.value);
+        });
+
+        // Initial load
+        renderCharts(0);
+
+    </script>
+
+</body>
+
+</html>
